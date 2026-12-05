@@ -11,7 +11,7 @@ use Symfony\Component\Serializer\Normalizer\NormalizerInterface;
 class JobIdNormalizer implements NormalizerInterface, DenormalizerInterface
 {
     /**
-     * @phpstan-ignore-next-line
+     * @return mixed[]|string|int|float|bool|\ArrayObject<array-key, mixed>|null \ArrayObject is used to make sure an empty object is encoded as an object not an array
      */
     public function normalize(mixed $object, ?string $format = null, array $context = []): float|array|\ArrayObject|bool|int|string|null
     {
