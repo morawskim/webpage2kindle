@@ -113,6 +113,6 @@
         "behat/behat": "*",
         "friends-of-behat/symfony-extension": "^2.5",
         "symfony/browser-kit": "8.1.*",
-        "symfony/css-selector": "8.1.*"
+        "symfony/css-selector": "8.2.*"
     }
 }
